@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102f36">
+<link rel="icon" href="post.png">
+<title>Windpost · 风栖邮湾 — Gameplay Trailer</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    min-height: 100%;
+    background: radial-gradient(ellipse at 50% 25%, #1e4b50 0%, #0d262e 72%, #08181e 100%);
+    color: #fff2d6;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 18px 40px;
+  }
+  .card {
+    width: min(1080px, 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-align: center;
+  }
+  .brand img {
+    width: 44px;
+    height: 44px;
+    filter: drop-shadow(0 4px 10px rgba(0,0,0,.35));
+  }
+  .brand h1 {
+    margin: 0;
+    font-size: clamp(20px, 2.6vw, 28px);
+    font-weight: 600;
+    letter-spacing: .12em;
+  }
+  .sub {
+    margin: -10px 0 4px;
+    font-size: 14px;
+    color: #f0d7aa;
+    opacity: .9;
+    text-align: center;
+  }
+  .player-wrap {
+    width: 100%;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, .55), 0 0 0 1px rgba(255, 224, 170, .18);
+    background: #061217;
+  }
+  video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #061217;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 4px;
+  }
+  a.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 22px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: transform .15s ease, background .15s ease, box-shadow .15s ease;
+  }
+  a.btn:hover { transform: translateY(-1px); }
+  a.primary {
+    background: linear-gradient(135deg, #e7b564, #d08c45);
+    color: #10262c;
+    box-shadow: 0 8px 20px rgba(231, 181, 100, .28);
+  }
+  a.secondary {
+    background: rgba(255, 242, 214, .11);
+    color: #fff2d6;
+    border: 1px solid rgba(255, 242, 214, .22);
+  }
+  a.secondary:hover { background: rgba(255, 242, 214, .18); }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="brand">
+      <img src="post.png" alt="Windpost">
+      <h1>WINDPOST · 风栖邮湾</h1>
+    </div>
+    <p class="sub">Official 1080p Gameplay Trailer (0:53) · 实机宣传片</p>
+    <div class="player-wrap">
+      <video controls autoplay muted playsinline preload="metadata" poster="demo-poster.jpg">
+        <source src="trailer.mp4" type="video/mp4">
+        Your browser does not support HTML5 video. <a href="trailer.mp4">Download MP4</a>.
+      </video>
+    </div>
+    <div class="actions">
+      <a class="btn primary" href="./">Play Online in Browser (WebGL) · 立即在线试玩</a>
+      <a class="btn secondary" href="https://github.com/sangcodex/Windpost">GitHub Repository · 源码仓库</a>
+      <a class="btn secondary" href="trailer.mp4" download="Windpost-Trailer.mp4">Download 1080p MP4</a>
+    </div>
+  </main>
+</body>
+</html>

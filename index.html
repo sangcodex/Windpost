@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#102f36">
+<link rel="icon" href="post.png">
+<title>Windpost · 风栖邮湾</title>
+<style>
+html,body,canvas{display:block;width:100%;height:100%;margin:0;overflow:hidden;background:#0e2a32;color:#fff2d6}
+canvas{outline:none}
+#cover{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:30px;background:radial-gradient(ellipse at 50% 40%,#265557,#0c2932 75%);font:17px Georgia,serif;letter-spacing:.48em}
+#cover img{width:106px;filter:drop-shadow(0 8px 9px #0003)}
+#track{width:220px;height:3px;background:#ffffff24;border-radius:5px;overflow:hidden}
+#fill{display:block;height:100%;width:0;background:#edbd6f;transition:width .14s}
+#status{font:14px system-ui,sans-serif;letter-spacing:.05em;max-width:80vw;text-align:center}
+</style>
+</head>
+<body>
+<canvas id="player" width="1280" height="800" tabindex="0"></canvas>
+<div id="cover"><img alt="" src="post.png"><div>WINDPOST</div><div id="track"><span id="fill"></span></div><div id="status" role="status"></div></div>
+<script src="Build/Web.loader.js"></script>
+<script>
+const target=document.getElementById("player")
+const label=document.getElementById("status")
+target.addEventListener("contextmenu", event => event.preventDefault())
+createUnityInstance(target,{
+    dataUrl:"Build/Web.data.unityweb",
+    frameworkUrl:"Build/Web.framework.js.unityweb",
+    codeUrl:"Build/Web.wasm.unityweb",
+    streamingAssetsUrl:"StreamingAssets",
+    companyName:"Windpost Studio",
+    productName:"Windpost",
+    productVersion:"2.0.0",
+    devicePixelRatio:1,
+    autoSyncPersistentDataPath:true,
+    matchWebGLToCanvasSize:true
+}, value=>{
+    document.getElementById("fill").style.width=value*100+"%"
+    label.textContent=Math.floor(value*100)+"%"
+}).then(()=>{
+    document.getElementById("cover").remove()
+    target.focus()
+}).catch(error=>{label.textContent=String(error)})
+</script>
+</body>
+</html>
