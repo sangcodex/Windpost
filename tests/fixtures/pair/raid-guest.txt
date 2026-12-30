@@ -1,0 +1,9 @@
+RAID_WAIT role=guest address=127.0.0.1
+RAID_LINK role=guest voyage=f752905ceaed4e94a02b7f964e86b793
+RAID_GATE role=guest open=0 frame=0 rejoin=0
+RAID_GATE role=guest open=1 frame=194 rejoin=0
+RAID_INTERRUPT role=guest frame=406
+RAID_GATE role=guest open=2 frame=407 rejoin=1
+RAID_GATE role=guest open=3 frame=675 rejoin=1
+RAID_OK role=guest voyage=f752905ceaed4e94a02b7f964e86b793 gates=4 frame=936 packets=473 rejoin=1 awards=1 receipts=1 elapsed=107.00s updates=5992 update_hz=56.00
+PROOF_END errors=0 frames=8588

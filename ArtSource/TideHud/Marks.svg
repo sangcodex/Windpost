@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256" fill="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+  <title>Seventh Pier • Tidebound Sigils</title>
+  <g id="longsword">
+    <path d="M21 37L43 11L57 7L53 21L27 43Z M10 26L22 33L32 43L38 55L30 52L27 46L18 37L12 34ZM20 41L23 44L14 53L14 57L7 57L7 50L11 50Z"/>
+    <path fill="none" stroke="#ffffff" stroke-width="2" d="M10 37L12 46L25 54"/>
+  </g>
+  <g transform="translate(64)" id="bow">
+    <path d="M17 5Q49 20 49 32Q47 45 16 59L20 51Q38 41 41 32Q38 23 20 13ZM6 26L15 30H49L44 24L60 32L44 40L49 34H15L6 38L9 32Z"/>
+    <path fill="none" stroke="#ffffff" stroke-width="2.4" d="M19 10L15 32L18 54"/>
+  </g>
+  <g transform="translate(128)" id="astrolabe">
+    <path d="M32 4L37 16L49 21L37 26L32 38L27 26L15 21L27 16ZM27 39L32 42L37 39L34 56L32 60L30 56Z"/>
+    <path d="M22 8Q5 25 23 38M42 8Q59 25 41 38" fill="none" stroke="#ffffff" stroke-width="4"/>
+  </g>
+  <g transform="translate(192)" id="hooks">
+    <path d="M7 8Q20 6 35 22L48 37L43 42L27 28Q11 15 16 24L24 33Q3 24 7 8ZM40 46L51 35L52 42L59 50L51 57L45 49ZM56 7Q60 21 43 29L39 25L48 16Q44 14 34 21L29 16Q40 6 56 7ZM28 31L34 36L23 47L24 51L14 47L11 37L16 38ZM15 49L10 56L6 52L10 45Z"/>
+  </g>
+  <g transform="translate(0 64)" id="ballast">
+    <path d="M18 31L40 8L56 8L56 24L33 46L28 41L43 21L23 36ZM8 26L38 56L29 55L20 47L13 55L8 50L16 43L9 35Z"/>
+  </g>
+  <g transform="translate(64 64)" id="spear">
+    <path d="M57 6L50 28L41 29L37 39L25 27L36 23L37 14ZM27 33L31 37L12 57L6 58L8 52ZM22 24Q8 23 8 13Q15 18 24 15Q29 14 34 19Z"/>
+  </g>
+  <g transform="translate(128 64)" id="tidal-oath">
+    <path d="M32 6L39 21L55 20L43 31L48 47L32 37L16 47L21 31L9 20L25 21Z M32 19L27 29L32 34L37 29Z" fill-rule="evenodd"/>
+    <path d="M10 36C10 54 54 54 54 36C59 62 5 62 10 36Z"/>
+  </g>
+  <g transform="translate(192 64)" id="lightning">
+    <path d="M40 5L11 36L27 36L21 60L54 25H36ZM19 14L8 26L7 18ZM50 38L57 44L41 52Z"/>
+  </g>
+  <g transform="translate(0 128)" id="starseal">
+    <path d="M32 4L39 25L60 32L39 39L32 60L25 39L4 32L25 25Z M32 21L26 32L32 43L38 32Z" fill-rule="evenodd"/>
+    <path d="M12 13L22 19L18 23ZM52 13L46 23L42 19ZM12 51L18 41L22 45ZM52 51L42 45L46 41Z"/>
+  </g>
+  <g transform="translate(64 128)" id="undertow">
+    <path d="M7 47C23 39 14 13 38 11Q51 10 56 24C41 14 29 29 42 35Q49 37 54 30C47 52 22 35 32 22Q23 26 24 40L30 45Q16 52 7 47ZM12 52C34 51 38 40 56 45Q45 47 36 53Q23 59 12 52Z"/>
+    <circle cx="12" cy="28" r="3.5"/>
+  </g>
+  <g transform="translate(128 128)" id="forge">
+    <path d="M16 23Q19 31 22 30Q32 20 26 5Q42 12 41 29Q47 26 48 17C65 40 47 55 37 57Q47 43 33 31Q34 39 27 44L23 39Q19 49 27 57Q5 53 10 32Z"/>
+  </g>
+  <g transform="translate(192 128)" id="guard">
+    <path d="M32 5L56 14Q56 44 32 59Q8 44 8 14ZM32 12L15 19Q15 40 32 50Q49 40 49 19Z M32 18L43 23Q42 35 32 42Z" fill-rule="evenodd"/>
+  </g>
+  <g transform="translate(0 192)" id="evade">
+    <path d="M21 12L40 32L13 52L28 32ZM39 12L58 32L31 52L46 32ZM16 19L25 31L6 31ZM6 36L21 36L8 43Z"/>
+  </g>
+  <g transform="translate(64 192)" id="provisions">
+    <path d="M16 12L24 6L35 12L46 6L51 12L40 21L48 27Q63 49 43 55H21Q1 49 16 27L24 21ZM29 27V34H22V41H29V48H36V41H43V34H36V27Z" fill-rule="evenodd"/>
+  </g>
+  <g transform="translate(128 192)" id="pilot">
+    <path d="M32 4L56 55L32 43L8 55Z"/>
+  </g>
+  <g transform="translate(192 192)" id="joiner">
+    <path d="M7 6L21 20L25 16L14 5H30L44 18L33 29L47 43L51 38L58 46L46 58L38 51L43 47L29 33L18 44L5 30V17L16 28L20 24Z"/>
+  </g>
+</svg>

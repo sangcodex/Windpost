@@ -1,0 +1,17 @@
+outfit.0=海誓银甲
+outfit.1=隼羽猎装
+outfit.2=天穹星图
+outfit.3=珊瑚簪
+outfit.4=铜镜工装
+outfit.school=起始职业
+outfit.recommend=职业技  /  推荐武器
+outfit.style=行装  V
+outfit.tool=武器  F
+outfit.rotate=拖动旅人或按 A / D 转身
+outfit.loaded=续航沿用存档，选择仅用于新航次和首次加入
+outfit.free=职业决定技能，行装和武器可自由搭配
+outfit.skill.0=潮环能恢复体力。将盾迎向来袭的敌人，及时招架后追击。
+outfit.skill.1=瞄准最先靠近的目标，落雷会打击它身边的敌人。
+outfit.skill.2=在前方敌人的脚下聚起星阵，打断一群敌人的进攻。
+outfit.skill.3=浪涌让身边的敌人失衡，趁机绕到背后出手。
+outfit.skill.4=让炉火从身边迸发。对付重甲时先蓄力破甲。

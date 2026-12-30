@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Enamel
+  m_Shader: {fileID: 4800000, guid: b797ed991cd724bb9aabace594b1441b, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Detail:
+        m_Texture: {fileID: 2800000, guid: 8e5dba938a8ea41e4819611d25978d19, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _mossy_rock:
+        m_Texture: {fileID: 2800000, guid: 53a0c7786b9694508a6b94b16c41c3e8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _rough_plaster_03:
+        m_Texture: {fileID: 2800000, guid: 967bebce1004244678a8972ce2c5573a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _rough_wood:
+        m_Texture: {fileID: 2800000, guid: eb402ef1dc1b54cf1a61c58a3173699f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _sakura_bark:
+        m_Texture: {fileID: 2800000, guid: 608a15d7428a843a49116ec2fbc9ec87, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Hunter: 0
+    m_Colors:
+    - _Ghost: {r: 0, g: 0, b: 0, a: 0}
+    - _Lacquer: {r: 0, g: 0, b: 0, a: 0}
+    - _Pigment: {r: 1, g: 1, b: 1, a: 0}
+    - _Tint: {r: 1, g: 1, b: 1, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

@@ -1,0 +1,6 @@
+{
+    "name": "Windpost.Tests.Editor",
+    "includePlatforms": ["Editor"],
+    "optionalUnityReferences": ["TestAssemblies"],
+    "autoReferenced": false
+}

@@ -1,0 +1,5 @@
+dockfix.review=同伴换了蓝图，请先确认落点再按左键
+dockfix.landing=请给楼梯口留出通道，在前方接上层楼板
+dockfix.fit=预装旧机关，工况 {0}%，建好后按 H 修理
+dockfix.plan=将装回 {0} 件旧机关，左键确认
+dockfix.return=拆除后收回木料，旧机关保留原有工况

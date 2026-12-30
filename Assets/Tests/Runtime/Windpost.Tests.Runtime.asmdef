@@ -1,0 +1,5 @@
+{
+    "name": "Windpost.Tests.Runtime",
+    "optionalUnityReferences": ["TestAssemblies"],
+    "autoReferenced": false
+}

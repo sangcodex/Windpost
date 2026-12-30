@@ -1,0 +1,10 @@
+sea.keys={0:0.##} ×    End  线索    右键  取消或收图
+sea.track=找线索
+sea.mark=线索
+sea.rack=到港口的门牌架旁查看旧街拾遗。
+sea.pool=查看已围出的水域，核对堤坝和闸门。
+sea.east=东湾两处沙嘴之间适合观察潮汐。
+sea.load=去柜台交付{0}。
+sea.reg=前往潮票岛港务厅查看泊位登记。
+sea.desk=大厅绘图桌  ·  可圈地
+sea.field=回大厅绘图桌可圈地

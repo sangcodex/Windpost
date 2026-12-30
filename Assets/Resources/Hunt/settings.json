@@ -1,0 +1,11 @@
+{
+  "port": 39741,
+  "sendRate": 20,
+  "maxMessage": 393216,
+  "idleLimit": 8,
+  "retry": 1.5,
+  "savePeriod": 25,
+  "walk": 4.65,
+  "swim": 2.65,
+  "sensitivity": 0.137
+}
